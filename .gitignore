@@ -1,0 +1,136 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+.env
+
+# typescript
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Screenshots e arquivos temporários
+screenshots/
+*.tmp
+*.temp
+/temp/
+
+# Builds
+/ios/build/
+/android/build/
+/android/app/build/
+/android/.gradle/
+
+# Logs
+*.log
+logs/
+
+# Keystores e certificados (NUNCA commitar)
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+keystore.properties
+
+app-example
+
+# generated native folders
+/ios
+/android
+
+# API Keys Environment Files (SEGURANÇA)
+.env.dev
+.env.prod
+.env.local
+.env.development
+.env.production
+
+# Documentação temporária e backups
+TEMP_*
+*.backup
+*.bak
+
+# Arquivos de configuração sensíveis
+secrets.json
+config/production.json
+
+# Scripts de automação (não essenciais)
+*.bat
+*.sh
+*.ps1
+diagnostico_qr.*
+prepare_screenshots.*
+switch-to-dev.*
+switch-to-prod.*
+test_github_repo.*
+teste_rapido.*
+upload_presentation.*
+create_keystore_isaias_furtado.*
+
+# Pasta duplicada (não essencial)
+workmaps/
+
+# Arquivos temporários
+*.bak
+*.backup
+TEMP_*
+*.tmp
+temp/
+
+# Documentação não essencial (manter apenas README.md)
+APK_ISAIAS_FURTADO_STATUS.md
+BUILD_APK_GUIDE.md
+BUILD_VERIFICATION_REPORT.md
+GEOLOCATION_SETUP.md
+ICON_AND_NAME_VERIFICATION.md
+LAYOUT_RESPONSIVO.md
+SAFE_AREA_SETUP.md
+STYLESHEETS_VERIFICATION.md
+*_DOCUMENTATION.md
+*_SETUP.md
+*_GUIDE.md
+*_STATUS.md
+*_REPORT.md
+*_VERIFICATION.md
